@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>나만의 버스 서비스</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <h1>나만의 버스 서비스</h1>
+  <div id="status-bar">
+    <div id="recommendation" aria-live="polite"></div>
+    <div id="controls">
+      <div id="current-time" aria-label="현재 시간"></div>
+      <input id="time-input" type="time" aria-label="기준 시간 입력" />
+      <button id="apply-time" type="button">이 시간 기준으로 보기</button>
+      <button id="reset-time" type="button">현재 시간으로 돌아가기</button>
+      <div id="view-mode" aria-live="polite"></div>
+    </div>
+  </div>
+  <div id="bus-list"></div>
+
+  <script src="./script.js"></script>
+  </body>
+  </html>
+
+
